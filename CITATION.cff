@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite them as below, together with the ESSA paper."
+title: "Detection sensitivity and a density limit for lunar pits in eastern Mare Frigoris: data and code"
+type: dataset
+authors:
+  - family-names: Tang
+    given-names: Tze-Hsiang
+    affiliation: Independent Researcher
+version: 1.0.0
+repository-code: "https://github.com/seantangth/mare-frigoris-pit-search"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+keywords:
+  - Moon
+  - lunar pits
+  - lava tubes
+  - Mare Frigoris
+  - LROC NAC
+  - deep learning
+references:
+  - type: article
+    title: "New candidate cave entrances on the Moon found using deep learning"
+    authors:
+      - family-names: Le Corre
+        given-names: Daniel
+      - family-names: Mason
+        given-names: Nigel
+      - family-names: Bernard-Salas
+        given-names: Jeronimo
+      - family-names: Mary
+        given-names: David
+      - family-names: Cox
+        given-names: Nick
+    journal: Icarus
+    volume: 441
+    start: 116675
+    year: 2025
+    doi: 10.1016/j.icarus.2025.116675

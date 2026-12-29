@@ -1,0 +1,79 @@
+run,id,det_id,image_id,lon,lat,class_name,confidence,bbox_w_m,bbox_h_m,first_verdict,first_verdict_blind,final_verdict,changed,evidence,comparison_images,comparison_sun_higher_deg,note
+east,E1,M1129275145RE_r018_c002_d001,M1129275145RE,30.6612533,51.5742183,skylight,0.9933,44.5,41.2,boulder,no,boulder,no,survey image,,,
+east,E2,M1129275145LE_r001_c001_d001,M1129275145LE,29.9615988,53.2937187,skylight,0.9036,23.3,26.6,impact crater,no,impact crater,no,survey image,,,
+east,E3,M1325782504LE_r015_c000_d001,M1325782504LE,29.5412769,53.1584877,skylight,0.8940,41.3,30.5,boulder,no,boulder,no,survey image,,,
+east,E4,M1325782504LE_r005_c002_d001,M1325782504LE,29.9557087,54.2147068,skylight,0.8848,38.8,42.0,unclear,no,impact crater,yes,other images,M1192851667RE M1243492270LE,,Settled with the sun direction and two more survey images of the same spot
+east,E5,M1129275145LE_r002_c002_d001,M1129275145LE,30.2071199,53.1325246,skylight,0.8246,31.0,33.3,impact crater,no,impact crater,no,survey image,,,
+east,E6,M1267003724LE_r013_c001_d002,M1267003724LE,30.4157684,53.5520063,skylight,0.7734,35.4,35.3,impact crater,no,impact crater,no,survey image,,,
+east,E7,M1129275145RE_r018_c003_d001,M1129275145RE,30.7350261,51.5391486,skylight,0.5758,29.7,25.6,boulder,no,boulder,no,survey image,,,
+east,E8,M1282253160LE_r014_c003_d001,M1282253160LE,27.8697702,51.5163535,pit,0.8330,217.1,239.6,unclear,no,impact crater,yes,survey image,,,Settled with the sun direction. Cut by a tile edge
+east,E9,M1371527792LE_r003_c000_d001,M1371527792LE,28.7971172,53.3567284,pit,0.9411,371.9,362.1,impact crater,no,impact crater,no,survey image,,,Added when the rule for pit-class detections went from 300 m to 500 m
+east,E10,M1175255433LE_r012_c002_d001,M1175255433LE,25.8916092,52.0574800,pit,0.9908,411.4,431.2,impact crater,no,impact crater,no,survey image,,,Added when the rule for pit-class detections went from 300 m to 500 m
+east,E11,M1162240419RE_r013_c003_d001,M1162240419RE,31.1664608,53.9462150,pit,0.9681,354.9,448.8,impact crater,no,impact crater,no,survey image,,,"Added when the rule for pit-class detections went from 300 m to 500 m. Touches a tile edge, so its size is a lower limit"
+east,E12,M1267038879RE_r007_c001_d001,M1267038879RE,25.1781391,53.7084636,pit,0.9999,414.1,456.8,impact crater,no,impact crater,no,survey image,,,Added when the rule for pit-class detections went from 300 m to 500 m
+east,E13,M1404405190LE_r001_c001_d001,M1404405190LE,25.8157140,55.0909195,pit,0.6379,461.0,473.2,impact crater,no,impact crater,no,survey image,,,Added when the rule for pit-class detections went from 300 m to 500 m
+east,E14,M1131629040RE_r014_c002_d001,M1131629040RE,30.9046923,51.8979933,pit,0.7348,425.7,487.7,impact crater,no,impact crater,no,survey image,,,Added when the rule for pit-class detections went from 300 m to 500 m
+east,E15,M1317506989RE_r009_c001_d001,M1317506989RE,28.0807619,54.8748235,pit,0.8897,498.0,414.8,impact crater,no,impact crater,no,survey image,,,Added when the rule for pit-class detections went from 300 m to 500 m
+east,E16,M1175255433LE_r009_c001_d001,M1175255433LE,25.7480876,52.3978018,pit,0.9445,499.0,333.0,impact crater,no,impact crater,no,survey image,,,"Added when the rule for pit-class detections went from 300 m to 500 m. Touches a tile edge, so its size is a lower limit"
+west,C001,M1159983712RE_r012_c002_d001,M1159983712RE,16.5582303,55.0750172,skylight,0.9995,94.2,113.5,boulder,yes,boulder,no,survey image,,,
+west,C002,M1159983712LE_r013_c002_d001,M1159983712LE,16.2348876,54.9718312,skylight,0.9973,58.1,55.7,skylight,yes,impact crater,yes,other light,M1164695351LE,10,
+west,C003,M1159983712RE_r011_c002_d001,M1159983712RE,16.6431501,55.1606640,skylight,0.9966,48.9,49.6,impact crater,yes,impact crater,no,survey image,,,
+west,C004,M1159983712RE_r013_c001_d001,M1159983712RE,16.4675228,55.0250260,skylight,0.9943,49.0,54.4,boulder,yes,boulder,no,survey image,,,
+west,C005,M1280003683LE_r004_c002_d001,M1280003683LE,12.4716234,53.6173645,skylight,0.9918,29.5,33.6,unclear,yes,impact crater,yes,other light,M1223562398RE,15,"Shallow crater: floor visible under higher sun, seen in calibrated I/F values"
+west,C006,M1280003683LE_r017_c002_d001,M1280003683LE,12.4718038,52.2539057,skylight,0.9911,33.6,32.4,impact crater,yes,impact crater,no,survey image,,,
+west,C007,M1280003683LE_r014_c002_d001,M1280003683LE,12.4723279,52.5593700,skylight,0.9889,32.2,29.3,impact crater,yes,impact crater,no,survey image,,,
+west,C008,M1162368562LE_r022_c002_d001,M1162368562LE,11.7027088,52.3389087,skylight,0.9816,38.3,37.8,impact crater,yes,impact crater,no,survey image,,,
+west,C009,M1280003683LE_r009_c002_d001,M1280003683LE,12.5244969,53.1138058,skylight,0.9805,53.4,41.1,impact crater,yes,impact crater,no,survey image,,,
+west,C010,M1175340763LE_r023_c001_d001,M1175340763LE,13.0696535,55.1557899,skylight,0.9700,41.1,33.7,impact crater,yes,impact crater,no,survey image,,,
+west,C011,M1182325371RE_r007_c002_d001,M1182325371RE,24.7383023,50.5070251,skylight,0.9689,43.1,42.3,boulder,yes,boulder,no,survey image,,,
+west,C012,M1208306017RE_r019_c002_d001,M1208306017RE,12.7980500,54.5612257,skylight,0.9656,27.9,30.1,boulder,yes,boulder,no,survey image,,,
+west,C013,M1236480551RE_r017_c002_d001,M1236480551RE,22.9811853,55.8572843,skylight,0.9638,64.2,64.6,impact crater,yes,impact crater,no,survey image,,,
+west,C014,M1159941091LE_r013_c003_d001,M1159941091LE,23.0570481,50.7050621,skylight,0.9593,29.3,24.9,impact crater,yes,impact crater,no,other light,M1317549258LE M1149368215RE M1269401738RE,5 14 14,"Least certain verdict. Bright rays, but the shadow suggests a depth of about 0.3 of the diameter (rough estimate), deeper than usual for a small crater. Two of the comparison images also seen in calibrated I/F values, because the 8-bit stretch clips the deep shadow"
+west,C015,M1160005097LE_r005_c002_d001,M1160005097LE,13.0219057,54.3380926,skylight,0.9588,21.3,27.5,unclear,yes,boulder,yes,survey image,,,"Weaker evidence: settled from the survey image alone, no image under other light was used"
+west,C016,M1175340763LE_r017_c001_d001,M1175340763LE,13.0865353,55.6748067,skylight,0.9567,29.1,32.1,impact crater,yes,impact crater,no,survey image,,,
+west,C017,M1160005097LE_r001_c001_d001,M1160005097LE,12.9275763,54.6832357,skylight,0.9566,29.8,30.0,impact crater,yes,impact crater,no,survey image,,,
+west,C018,M1159983712RE_r012_c002_d002,M1159983712RE,16.5554329,55.1311241,skylight,0.9496,55.0,48.7,boulder,yes,boulder,no,survey image,,,
+west,C019,M1159983712LE_r013_c002_d002,M1159983712LE,16.2077282,54.9854618,skylight,0.9402,53.5,57.1,skylight,yes,impact crater,yes,other light,M1164695351LE,10,
+west,C020,M1241178386LE_r001_c001_d001,M1241178386LE,23.5256890,53.2411109,skylight,0.9396,40.7,47.9,boulder,yes,boulder,no,survey image,,,
+west,C021,M1197603632LE_r007_c002_d001,M1197603632LE,23.1162095,56.3223504,skylight,0.9377,80.5,81.6,impact crater,yes,impact crater,no,survey image,,,
+west,C022,M1236480551LE_r019_c000_d001,M1236480551LE,22.2811737,55.7032916,skylight,0.9331,43.2,45.5,impact crater,yes,impact crater,no,survey image,,,
+west,C023,M1236529710LE_r016_c001_d001,M1236529710LE,14.5268123,52.8211498,skylight,0.9218,27.2,27.3,impact crater,yes,impact crater,no,survey image,,,
+west,C024,M1300022196RE_r001_c003_d001,M1300022196RE,16.5490287,59.4026944,skylight,0.9045,25.5,28.5,boulder,yes,boulder,no,survey image,,,
+west,C025,M1221128886LE_r010_c001_d001,M1221128886LE,24.2347070,53.1152182,skylight,0.8990,71.0,65.4,impact crater,yes,impact crater,no,survey image,,,
+west,C026,M1159962380LE_r007_c000_d001,M1159962380LE,19.1762664,54.5463338,skylight,0.8914,23.5,23.8,impact crater,yes,impact crater,no,survey image,,,
+west,C027,M1159983712RE_r013_c001_d002,M1159983712RE,16.3340808,55.0128673,skylight,0.8914,67.8,95.7,impact crater,yes,impact crater,no,survey image,,,
+west,C028,M1159983712LE_r022_c002_d001,M1159983712LE,16.1714218,54.0754781,skylight,0.8878,32.5,27.6,unclear,yes,impact crater,yes,other light,M1476066093RE,14,"Shallow crater: floor visible under higher sun, seen in calibrated I/F values"
+west,C029,M1304669061LE_r001_c002_d001,M1304669061LE,23.6007260,50.8889325,skylight,0.8811,63.0,61.9,impact crater,yes,impact crater,no,survey image,,,
+west,C030,M1205950110LE_r003_c002_d001,M1205950110LE,12.9490541,58.0935425,skylight,0.8808,48.9,58.7,impact crater,yes,impact crater,no,other light,M1300043283RE M1256484014RE,10 6,
+west,C031,M1295341996RE_r019_c001_d001,M1295341996RE,11.8790100,49.6924673,skylight,0.8670,32.3,28.7,impact crater,yes,impact crater,no,survey image,,,
+west,C032,M1280003683RE_r007_c002_d001,M1280003683RE,12.7713327,53.3723064,skylight,0.8626,37.9,34.6,impact crater,yes,impact crater,no,survey image,,,
+west,C033,M1159983712RE_r014_c002_d001,M1159983712RE,16.6019597,54.9144440,skylight,0.8518,39.2,37.0,unclear,yes,boulder,yes,survey image,,,"Weaker evidence: settled from the survey image alone, no image under other light was used"
+west,C034,M1302377458RE_r018_c002_d001,M1302377458RE,15.5234704,57.1758241,skylight,0.8295,38.6,43.2,skylight,yes,impact crater,yes,other light,M1195297307RE M1328231886RE,2 2,Weaker evidence: the sun is only 2 degrees higher in the comparison images
+west,C035,M1159983712RE_r012_c002_d003,M1159983712RE,16.5694737,55.0833844,skylight,0.8266,56.0,73.0,boulder,yes,boulder,no,survey image,,,
+west,C036,M1159962380RE_r005_c001_d001,M1159962380RE,19.7710073,54.7321130,skylight,0.8234,30.0,28.1,boulder,yes,boulder,no,survey image,,,
+west,C037,M1175340763LE_r012_c001_d001,M1175340763LE,13.0154945,56.2258986,skylight,0.8216,34.6,36.1,impact crater,yes,impact crater,no,survey image,,,
+west,C038,M1182325371LE_r012_c002_d001,M1182325371LE,25.0231385,49.9759698,skylight,0.8123,27.4,31.9,impact crater,yes,impact crater,no,survey image,,,
+west,C039,M1376263105RE_r009_c002_d001,M1376263105RE,23.7805975,50.1667942,skylight,0.8111,46.9,47.5,impact crater,yes,impact crater,no,survey image,,,
+west,C040,M1369229487LE_r004_c001_d001,M1369229487LE,22.1617463,51.0311794,skylight,0.8056,58.7,60.9,impact crater,yes,impact crater,no,survey image,,,
+west,C041,M1159983712LE_r024_c001_d001,M1159983712LE,16.0007158,53.9115645,skylight,0.8054,46.8,56.1,skylight,yes,impact crater,yes,other light,M1116430585RE M1118788871LE,12 12,
+west,C042,M1159941091RE_r001_c000_d001,M1159941091RE,22.9699112,51.8687803,skylight,0.7975,28.0,30.7,impact crater,yes,impact crater,no,other light,M1241178386RE,12,
+west,C043,M1159983712LE_r000_c001_d001,M1159983712LE,15.8947490,56.2667406,skylight,0.7941,51.7,48.6,skylight,yes,impact crater,yes,other light,M1164695351LE M1177678830RE,10 11,
+west,C044,M1159983712LE_r001_c000_d001,M1159983712LE,15.8807235,56.2354830,skylight,0.7751,38.5,44.7,unclear,yes,impact crater,yes,other light,M1210640929LE,11,"Shallow crater: floor visible under higher sun, seen in calibrated I/F values"
+west,C045,M1159983712RE_r013_c002_d001,M1159983712RE,16.5749800,55.0456319,skylight,0.7582,26.1,28.7,unclear,yes,boulder,yes,survey image,,,"Weaker evidence: settled from the survey image alone, no image under other light was used"
+west,C046,M1267137408RE_r017_c000_d001,M1267137408RE,10.8828802,56.7877404,skylight,0.7078,59.0,59.7,impact crater,yes,impact crater,no,other light,M1149453778LE M1116466118RE,7 6,"Comparison images also seen in calibrated I/F values, because the 8-bit stretch clips the deep shadow; ground texture is visible inside the shadow"
+west,C047,M1164681122RE_r012_c001_d001,M1164681122RE,17.6024710,55.5364409,skylight,0.7035,26.1,29.2,unclear,yes,boulder,yes,survey image,,,"Weaker evidence: settled from the survey image alone, no image under other light was used"
+west,C048,M1159962380RE_r001_c000_d001,M1159962380RE,19.5775013,55.1585573,skylight,0.6318,60.9,62.2,impact crater,yes,impact crater,no,survey image,,,
+west,C049,M1302377458LE_r015_c002_d001,M1302377458LE,15.9471821,57.4627162,skylight,0.6082,77.0,75.6,impact crater,yes,impact crater,no,survey image,,,
+west,C050,M1208306017RE_r005_c002_d001,M1208306017RE,12.8096060,56.0244006,skylight,0.5992,23.3,34.5,impact crater,yes,impact crater,no,survey image,,,
+west,C051,M1302321187RE_r007_c003_d001,M1302321187RE,23.8739588,56.6765194,skylight,0.5977,59.0,68.2,impact crater,yes,impact crater,no,survey image,,,
+west,C052,M1159983712LE_r013_c003_d001,M1159983712LE,16.2619297,54.9476508,skylight,0.5857,40.5,37.9,impact crater,yes,impact crater,no,survey image,,,
+west,C053,M1280003683RE_r018_c003_d001,M1280003683RE,12.9491563,52.1737894,skylight,0.5856,27.1,25.5,impact crater,yes,impact crater,no,survey image,,,
+west,C054,M1213017972RE_r013_c000_d001,M1213017972RE,11.0969842,50.7359291,skylight,0.5855,25.6,30.8,impact crater,yes,impact crater,no,survey image,,,
+west,C055,M1205950110RE_r017_c001_d001,M1205950110RE,13.1266751,56.6524804,skylight,0.5853,35.6,46.9,skylight,yes,impact crater,yes,other light,M1269472192LE M1256484014RE,10 6,
+west,C056,M1159983712RE_r013_c000_d001,M1159983712RE,16.3016865,55.0033183,skylight,0.5426,36.2,26.2,boulder,yes,boulder,no,survey image,,,
+west,C057,M1159983712RE_r012_c002_d004,M1159983712RE,16.5108682,55.1511319,skylight,0.5111,34.4,38.2,boulder,yes,boulder,no,survey image,,,
+west,C058,M1243562594RE_r004_c002_d001,M1243562594RE,18.7996519,55.2157584,skylight,0.5062,33.6,36.2,unclear,yes,impact crater,yes,other light,M1389276851LE,11,"Shallow crater: floor visible under higher sun, seen in calibrated I/F values"
+west,C060,M1419759870RE_r009_c002_d001,M1419759870RE,21.8276253,53.9359844,pit,0.9999,419.5,413.0,impact crater,no,impact crater,no,survey image,,,Added when the rule for pit-class detections went from 300 m to 500 m
+west,C066,M1175298130LE_r014_c002_d001,M1175298130LE,19.6290225,56.0760776,pit,0.9995,230.0,233.1,impact crater,yes,impact crater,no,other light,M1208256795LE M1241206581LE M1345756091LE M1105787462LE,10 10 7 3,"Seen again on 2026-12-27 in four other images, because it was closest in size to the two pits missed in the reader test"
+west,C076,M1175298130RE_r001_c003_d001,M1175298130RE,20.2379653,57.3821257,pit,0.9966,305.5,259.3,impact crater,yes,impact crater,no,survey image,,,
+west,C110,M1192886756RE_r016_c002_d001,M1192886756RE,24.5273515,55.4374849,pit,0.9141,452.5,443.8,impact crater,no,impact crater,no,survey image,,,Added when the rule for pit-class detections went from 300 m to 500 m

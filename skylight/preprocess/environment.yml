@@ -1,0 +1,24 @@
+# ISIS environment for LROC NAC preprocessing (Linux x86-64).
+#
+# The ISIS version is fixed HERE and nowhere else. spiceinit's web service is
+# said to accept only the current ISIS release, so if spiceinit starts failing
+# with a version message, this is the line to change.
+#
+# Create with (channel priority must be "flexible", see the ISIS install guide):
+#   CONDA_CHANNEL_PRIORITY=flexible conda env create -p /opt/isis -f environment.yml
+#
+# usgs-astrogeology must come before conda-forge.
+name: isis-nac
+channels:
+  - usgs-astrogeology
+  - conda-forge
+dependencies:
+  - usgs-astrogeology::isis=10.0.0
+  # gdal_translate (8-bit conversion and change of pixel size) is in this package. ISIS pulls
+  # it in anyway (libgdal-core 3.12 with proj 9.7); it is listed because the pipeline calls it.
+  - libgdal-core
+  # For the tile step. 1.5.0 is the newest conda-forge build that fits ISIS 10.0.0's
+  # pins (libgdal-core 3.12, proj 9.7, Python 3.13); the tile step was tested with
+  # rasterio 1.5.2 / GDAL 3.12.2.
+  - rasterio=1.5.0
+  - numpy

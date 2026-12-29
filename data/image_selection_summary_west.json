@@ -1,0 +1,66 @@
+{
+ "made_taipei": "2026-12-23 01:52",
+ "range_south_north_west_east": [
+  50.0,
+  60.0,
+  11.0,
+  25.0
+ ],
+ "target": "sample points 0.05 x 0.10 deg inside the LROC mare boundary polygons",
+ "band_deg": 1.0,
+ "bands": 14,
+ "max_new": 200,
+ "criteria": {
+  "name": "essa",
+  "res_max": 1.5,
+  "res_inclusive": false,
+  "inc_max": 70.0,
+  "emi_max": 5.0
+ },
+ "overlap_rule": {
+  "min_frac": 0.2,
+  "min_km2": 40.0,
+  "window": [
+   50.0,
+   60.0,
+   0.0,
+   25.0
+  ]
+ },
+ "images_already_run": 54,
+ "candidates_passing": 5076,
+ "new_images": 200,
+ "jobs": 21,
+ "est_download_gb": 50.43,
+ "mare_pts": 12862,
+ "mare_km2": 34171,
+ "range_box_km2": 73837,
+ "mare_share_of_range_box": 0.4594,
+ "mare_latitude_range": [
+  50.0,
+  58.8
+ ],
+ "mare_pts_covered_by_first54": 72,
+ "mare_pts_not_coverable": 7,
+ "mare_km2_not_coverable": 18.3,
+ "incidence_min_median_max": [
+  52.66,
+  59.2,
+  69.88
+ ],
+ "resolution_min_median_max": [
+  0.475,
+  1.308,
+  1.499
+ ],
+ "footprint_bounds_south_north_west_east": [
+  48.76,
+  59.82,
+  10.7,
+  25.49
+ ],
+ "known_pits_in_range": [],
+ "known_pits_under_footprint_bounds": [],
+ "rows_without_edr_url": 0,
+ "next_band_would_need": null
+}

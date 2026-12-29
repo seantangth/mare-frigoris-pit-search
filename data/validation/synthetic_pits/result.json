@@ -1,0 +1,1052 @@
+{
+ "pits_used": 7978,
+ "not_scanned": 0,
+ "already_there": 2,
+ "by_size_and_depth": [
+  {
+   "inner_m": 15.0,
+   "depth_over_diameter": 0.15,
+   "n": 285,
+   "p": 0.0,
+   "lo95": 0.0,
+   "hi95": 0.014,
+   "supported": false,
+   "limit_per_1000km2": null,
+   "limit_with_low_p": null
+  },
+  {
+   "inner_m": 15.0,
+   "depth_over_diameter": 0.3,
+   "n": 285,
+   "p": 0.011,
+   "lo95": 0.002,
+   "hi95": 0.032,
+   "supported": false,
+   "limit_per_1000km2": 7.0744,
+   "limit_with_low_p": 38.9091
+  },
+  {
+   "inner_m": 15.0,
+   "depth_over_diameter": 0.6,
+   "n": 285,
+   "p": 0.283,
+   "lo95": 0.229,
+   "hi95": 0.343,
+   "supported": false,
+   "limit_per_1000km2": 0.275,
+   "limit_with_low_p": 0.3398
+  },
+  {
+   "inner_m": 15.0,
+   "depth_over_diameter": 1.0,
+   "n": 285,
+   "p": 0.375,
+   "lo95": 0.315,
+   "hi95": 0.437,
+   "supported": false,
+   "limit_per_1000km2": 0.2075,
+   "limit_with_low_p": 0.247
+  },
+  {
+   "inner_m": 25.0,
+   "depth_over_diameter": 0.15,
+   "n": 285,
+   "p": 0.196,
+   "lo95": 0.149,
+   "hi95": 0.249,
+   "supported": false,
+   "limit_per_1000km2": 0.397,
+   "limit_with_low_p": 0.5223
+  },
+  {
+   "inner_m": 25.0,
+   "depth_over_diameter": 0.3,
+   "n": 285,
+   "p": 0.556,
+   "lo95": 0.493,
+   "hi95": 0.618,
+   "supported": false,
+   "limit_per_1000km2": 0.14,
+   "limit_with_low_p": 0.1578
+  },
+  {
+   "inner_m": 25.0,
+   "depth_over_diameter": 0.6,
+   "n": 285,
+   "p": 0.668,
+   "lo95": 0.607,
+   "hi95": 0.725,
+   "supported": true,
+   "limit_per_1000km2": 0.1165,
+   "limit_with_low_p": 0.1282
+  },
+  {
+   "inner_m": 25.0,
+   "depth_over_diameter": 1.0,
+   "n": 285,
+   "p": 0.859,
+   "lo95": 0.81,
+   "hi95": 0.899,
+   "supported": true,
+   "limit_per_1000km2": 0.0906,
+   "limit_with_low_p": 0.0961
+  },
+  {
+   "inner_m": 40.0,
+   "depth_over_diameter": 0.15,
+   "n": 285,
+   "p": 0.815,
+   "lo95": 0.762,
+   "hi95": 0.86,
+   "supported": true,
+   "limit_per_1000km2": 0.0955,
+   "limit_with_low_p": 0.1021
+  },
+  {
+   "inner_m": 40.0,
+   "depth_over_diameter": 0.3,
+   "n": 285,
+   "p": 0.863,
+   "lo95": 0.815,
+   "hi95": 0.902,
+   "supported": true,
+   "limit_per_1000km2": 0.0902,
+   "limit_with_low_p": 0.0955
+  },
+  {
+   "inner_m": 40.0,
+   "depth_over_diameter": 0.6,
+   "n": 285,
+   "p": 0.938,
+   "lo95": 0.901,
+   "hi95": 0.964,
+   "supported": true,
+   "limit_per_1000km2": 0.083,
+   "limit_with_low_p": 0.0864
+  },
+  {
+   "inner_m": 40.0,
+   "depth_over_diameter": 1.0,
+   "n": 285,
+   "p": 0.926,
+   "lo95": 0.887,
+   "hi95": 0.955,
+   "supported": true,
+   "limit_per_1000km2": 0.084,
+   "limit_with_low_p": 0.0877
+  },
+  {
+   "inner_m": 60.0,
+   "depth_over_diameter": 0.15,
+   "n": 285,
+   "p": 0.952,
+   "lo95": 0.918,
+   "hi95": 0.974,
+   "supported": true,
+   "limit_per_1000km2": 0.0817,
+   "limit_with_low_p": 0.0848
+  },
+  {
+   "inner_m": 60.0,
+   "depth_over_diameter": 0.3,
+   "n": 285,
+   "p": 0.947,
+   "lo95": 0.913,
+   "hi95": 0.971,
+   "supported": true,
+   "limit_per_1000km2": 0.0822,
+   "limit_with_low_p": 0.0852
+  },
+  {
+   "inner_m": 60.0,
+   "depth_over_diameter": 0.6,
+   "n": 285,
+   "p": 0.947,
+   "lo95": 0.912,
+   "hi95": 0.971,
+   "supported": true,
+   "limit_per_1000km2": 0.0822,
+   "limit_with_low_p": 0.0853
+  },
+  {
+   "inner_m": 60.0,
+   "depth_over_diameter": 1.0,
+   "n": 285,
+   "p": 0.956,
+   "lo95": 0.923,
+   "hi95": 0.977,
+   "supported": true,
+   "limit_per_1000km2": 0.0814,
+   "limit_with_low_p": 0.0843
+  },
+  {
+   "inner_m": 90.0,
+   "depth_over_diameter": 0.15,
+   "n": 285,
+   "p": 0.966,
+   "lo95": 0.935,
+   "hi95": 0.984,
+   "supported": true,
+   "limit_per_1000km2": 0.0806,
+   "limit_with_low_p": 0.0832
+  },
+  {
+   "inner_m": 90.0,
+   "depth_over_diameter": 0.3,
+   "n": 285,
+   "p": 0.979,
+   "lo95": 0.953,
+   "hi95": 0.993,
+   "supported": true,
+   "limit_per_1000km2": 0.0795,
+   "limit_with_low_p": 0.0817
+  },
+  {
+   "inner_m": 90.0,
+   "depth_over_diameter": 0.6,
+   "n": 285,
+   "p": 0.957,
+   "lo95": 0.925,
+   "hi95": 0.978,
+   "supported": true,
+   "limit_per_1000km2": 0.0813,
+   "limit_with_low_p": 0.0841
+  },
+  {
+   "inner_m": 90.0,
+   "depth_over_diameter": 1.0,
+   "n": 285,
+   "p": 0.971,
+   "lo95": 0.942,
+   "hi95": 0.988,
+   "supported": true,
+   "limit_per_1000km2": 0.0801,
+   "limit_with_low_p": 0.0826
+  },
+  {
+   "inner_m": 130.0,
+   "depth_over_diameter": 0.15,
+   "n": 285,
+   "p": 0.982,
+   "lo95": 0.958,
+   "hi95": 0.995,
+   "supported": true,
+   "limit_per_1000km2": 0.0792,
+   "limit_with_low_p": 0.0812
+  },
+  {
+   "inner_m": 130.0,
+   "depth_over_diameter": 0.3,
+   "n": 285,
+   "p": 0.976,
+   "lo95": 0.949,
+   "hi95": 0.991,
+   "supported": true,
+   "limit_per_1000km2": 0.0797,
+   "limit_with_low_p": 0.082
+  },
+  {
+   "inner_m": 130.0,
+   "depth_over_diameter": 0.6,
+   "n": 285,
+   "p": 0.957,
+   "lo95": 0.925,
+   "hi95": 0.978,
+   "supported": true,
+   "limit_per_1000km2": 0.0813,
+   "limit_with_low_p": 0.0841
+  },
+  {
+   "inner_m": 130.0,
+   "depth_over_diameter": 1.0,
+   "n": 284,
+   "p": 0.978,
+   "lo95": 0.952,
+   "hi95": 0.992,
+   "supported": true,
+   "limit_per_1000km2": 0.0796,
+   "limit_with_low_p": 0.0817
+  },
+  {
+   "inner_m": 180.0,
+   "depth_over_diameter": 0.15,
+   "n": 285,
+   "p": 0.993,
+   "lo95": 0.973,
+   "hi95": 0.999,
+   "supported": true,
+   "limit_per_1000km2": 0.0784,
+   "limit_with_low_p": 0.08
+  },
+  {
+   "inner_m": 180.0,
+   "depth_over_diameter": 0.3,
+   "n": 285,
+   "p": 0.975,
+   "lo95": 0.947,
+   "hi95": 0.99,
+   "supported": true,
+   "limit_per_1000km2": 0.0798,
+   "limit_with_low_p": 0.0822
+  },
+  {
+   "inner_m": 180.0,
+   "depth_over_diameter": 0.6,
+   "n": 284,
+   "p": 0.982,
+   "lo95": 0.958,
+   "hi95": 0.995,
+   "supported": true,
+   "limit_per_1000km2": 0.0792,
+   "limit_with_low_p": 0.0812
+  },
+  {
+   "inner_m": 180.0,
+   "depth_over_diameter": 1.0,
+   "n": 285,
+   "p": 0.936,
+   "lo95": 0.899,
+   "hi95": 0.963,
+   "supported": true,
+   "limit_per_1000km2": 0.0831,
+   "limit_with_low_p": 0.0866
+  }
+ ],
+ "by_size": [
+  {
+   "inner_m": 15.0,
+   "inspected": {
+    "n": 1140,
+    "p": 0.167,
+    "lo95": 0.145,
+    "hi95": 0.191
+   },
+   "essa_050": {
+    "n": 1140,
+    "p": 0.167,
+    "lo95": 0.145,
+    "hi95": 0.191
+   },
+   "essa_080": {
+    "n": 1140,
+    "p": 0.118,
+    "lo95": 0.099,
+    "hi95": 0.14
+   }
+  },
+  {
+   "inner_m": 25.0,
+   "inspected": {
+    "n": 1140,
+    "p": 0.57,
+    "lo95": 0.539,
+    "hi95": 0.6
+   },
+   "essa_050": {
+    "n": 1140,
+    "p": 0.57,
+    "lo95": 0.54,
+    "hi95": 0.601
+   },
+   "essa_080": {
+    "n": 1140,
+    "p": 0.516,
+    "lo95": 0.485,
+    "hi95": 0.547
+   }
+  },
+  {
+   "inner_m": 40.0,
+   "inspected": {
+    "n": 1140,
+    "p": 0.885,
+    "lo95": 0.864,
+    "hi95": 0.904
+   },
+   "essa_050": {
+    "n": 1140,
+    "p": 0.885,
+    "lo95": 0.864,
+    "hi95": 0.904
+   },
+   "essa_080": {
+    "n": 1140,
+    "p": 0.868,
+    "lo95": 0.846,
+    "hi95": 0.888
+   }
+  },
+  {
+   "inner_m": 60.0,
+   "inspected": {
+    "n": 1140,
+    "p": 0.95,
+    "lo95": 0.935,
+    "hi95": 0.963
+   },
+   "essa_050": {
+    "n": 1140,
+    "p": 0.95,
+    "lo95": 0.935,
+    "hi95": 0.963
+   },
+   "essa_080": {
+    "n": 1140,
+    "p": 0.944,
+    "lo95": 0.928,
+    "hi95": 0.957
+   }
+  },
+  {
+   "inner_m": 90.0,
+   "inspected": {
+    "n": 1140,
+    "p": 0.968,
+    "lo95": 0.955,
+    "hi95": 0.978
+   },
+   "essa_050": {
+    "n": 1140,
+    "p": 0.968,
+    "lo95": 0.955,
+    "hi95": 0.978
+   },
+   "essa_080": {
+    "n": 1140,
+    "p": 0.963,
+    "lo95": 0.95,
+    "hi95": 0.974
+   }
+  },
+  {
+   "inner_m": 130.0,
+   "inspected": {
+    "n": 1139,
+    "p": 0.973,
+    "lo95": 0.962,
+    "hi95": 0.982
+   },
+   "essa_050": {
+    "n": 1139,
+    "p": 0.973,
+    "lo95": 0.962,
+    "hi95": 0.982
+   },
+   "essa_080": {
+    "n": 1139,
+    "p": 0.972,
+    "lo95": 0.96,
+    "hi95": 0.982
+   }
+  },
+  {
+   "inner_m": 180.0,
+   "inspected": {
+    "n": 1139,
+    "p": 0.972,
+    "lo95": 0.959,
+    "hi95": 0.981
+   },
+   "essa_050": {
+    "n": 1139,
+    "p": 0.972,
+    "lo95": 0.959,
+    "hi95": 0.981
+   },
+   "essa_080": {
+    "n": 1139,
+    "p": 0.967,
+    "lo95": 0.954,
+    "hi95": 0.977
+   }
+  }
+ ],
+ "by_size_and_band": [
+  {
+   "inner_m": 15.0,
+   "band": "0",
+   "n": 380,
+   "p": 0.195,
+   "lo95": 0.156,
+   "hi95": 0.238
+  },
+  {
+   "inner_m": 15.0,
+   "band": "1",
+   "n": 380,
+   "p": 0.171,
+   "lo95": 0.135,
+   "hi95": 0.213
+  },
+  {
+   "inner_m": 15.0,
+   "band": "2",
+   "n": 380,
+   "p": 0.126,
+   "lo95": 0.095,
+   "hi95": 0.164
+  },
+  {
+   "inner_m": 25.0,
+   "band": "0",
+   "n": 380,
+   "p": 0.639,
+   "lo95": 0.589,
+   "hi95": 0.688
+  },
+  {
+   "inner_m": 25.0,
+   "band": "1",
+   "n": 380,
+   "p": 0.603,
+   "lo95": 0.551,
+   "hi95": 0.652
+  },
+  {
+   "inner_m": 25.0,
+   "band": "2",
+   "n": 380,
+   "p": 0.453,
+   "lo95": 0.402,
+   "hi95": 0.504
+  },
+  {
+   "inner_m": 40.0,
+   "band": "0",
+   "n": 380,
+   "p": 0.905,
+   "lo95": 0.871,
+   "hi95": 0.933
+  },
+  {
+   "inner_m": 40.0,
+   "band": "1",
+   "n": 380,
+   "p": 0.903,
+   "lo95": 0.868,
+   "hi95": 0.931
+  },
+  {
+   "inner_m": 40.0,
+   "band": "2",
+   "n": 380,
+   "p": 0.847,
+   "lo95": 0.807,
+   "hi95": 0.882
+  },
+  {
+   "inner_m": 60.0,
+   "band": "0",
+   "n": 380,
+   "p": 0.963,
+   "lo95": 0.939,
+   "hi95": 0.98
+  },
+  {
+   "inner_m": 60.0,
+   "band": "1",
+   "n": 380,
+   "p": 0.947,
+   "lo95": 0.92,
+   "hi95": 0.968
+  },
+  {
+   "inner_m": 60.0,
+   "band": "2",
+   "n": 380,
+   "p": 0.934,
+   "lo95": 0.904,
+   "hi95": 0.957
+  },
+  {
+   "inner_m": 90.0,
+   "band": "0",
+   "n": 380,
+   "p": 0.976,
+   "lo95": 0.956,
+   "hi95": 0.989
+  },
+  {
+   "inner_m": 90.0,
+   "band": "1",
+   "n": 380,
+   "p": 0.979,
+   "lo95": 0.959,
+   "hi95": 0.991
+  },
+  {
+   "inner_m": 90.0,
+   "band": "2",
+   "n": 380,
+   "p": 0.95,
+   "lo95": 0.923,
+   "hi95": 0.97
+  },
+  {
+   "inner_m": 130.0,
+   "band": "0",
+   "n": 380,
+   "p": 0.971,
+   "lo95": 0.949,
+   "hi95": 0.985
+  },
+  {
+   "inner_m": 130.0,
+   "band": "1",
+   "n": 380,
+   "p": 0.979,
+   "lo95": 0.959,
+   "hi95": 0.991
+  },
+  {
+   "inner_m": 130.0,
+   "band": "2",
+   "n": 379,
+   "p": 0.974,
+   "lo95": 0.952,
+   "hi95": 0.987
+  },
+  {
+   "inner_m": 180.0,
+   "band": "0",
+   "n": 380,
+   "p": 0.976,
+   "lo95": 0.956,
+   "hi95": 0.989
+  },
+  {
+   "inner_m": 180.0,
+   "band": "1",
+   "n": 380,
+   "p": 0.979,
+   "lo95": 0.959,
+   "hi95": 0.991
+  },
+  {
+   "inner_m": 180.0,
+   "band": "2",
+   "n": 379,
+   "p": 0.96,
+   "lo95": 0.936,
+   "hi95": 0.978
+  }
+ ],
+ "by_threshold": [
+  {
+   "threshold": 0.5,
+   "n": 7978,
+   "p": 0.784,
+   "lo95": 0.774,
+   "hi95": 0.793
+  },
+  {
+   "threshold": 0.6,
+   "n": 7978,
+   "p": 0.779,
+   "lo95": 0.769,
+   "hi95": 0.789
+  },
+  {
+   "threshold": 0.7,
+   "n": 7978,
+   "p": 0.773,
+   "lo95": 0.763,
+   "hi95": 0.783
+  },
+  {
+   "threshold": 0.8,
+   "n": 7978,
+   "p": 0.764,
+   "lo95": 0.754,
+   "hi95": 0.774
+  },
+  {
+   "threshold": 0.9,
+   "n": 7978,
+   "p": 0.751,
+   "lo95": 0.74,
+   "hi95": 0.76
+  }
+ ],
+ "cut_by_tile_edge": {
+  "0": {
+   "n": 7312,
+   "p": 0.785,
+   "lo95": 0.775,
+   "hi95": 0.795
+  },
+  "1": {
+   "n": 666,
+   "p": 0.763,
+   "lo95": 0.727,
+   "hi95": 0.797
+  }
+ },
+ "one_pit_per_tile_against_four": {
+  "pits": 300,
+  "found_alone": 239,
+  "found_with_three_others": 239
+ },
+ "population_like_known_mare_pits": {
+  "pits_in_atlas": 16,
+  "p": 0.838,
+  "lo95": 0.706,
+  "hi95": 0.942,
+  "limit_per_1000km2": 0.0929,
+  "limit_with_low_p": 0.1102,
+  "limit_over_known_density": 31.3,
+  "expected_at_known_density": 0.096,
+  "reader_hit": 0.875,
+  "area_km2": 44000
+ },
+ "twins": {
+  "all": {
+   "pits": 15,
+   "views": 43,
+   "real": 0.878,
+   "twins": 0.813,
+   "real_minus_twins": 0.065,
+   "boot95": [
+    -0.126,
+    0.207
+   ]
+  },
+  "low_sun": {
+   "pits": 15,
+   "views": 30,
+   "real": 0.833,
+   "twins": 0.778,
+   "real_minus_twins": 0.056,
+   "boot95": [
+    -0.13,
+    0.193
+   ]
+  },
+  "mare_trained": {
+   "pits": 12,
+   "views": 35,
+   "real": 0.931,
+   "twins": 0.794,
+   "real_minus_twins": 0.137,
+   "boot95": [
+    0.044,
+    0.245
+   ]
+  },
+  "mare_not_trained": {
+   "pits": 3,
+   "views": 8,
+   "real": 0.667,
+   "twins": 0.889,
+   "real_minus_twins": -0.222,
+   "boot95": [
+    -1.0,
+    0.222
+   ]
+  },
+  "not_scanned": 0,
+  "views": [
+   {
+    "pit_id": "central-mare-fecunditatis-pit",
+    "bin": "control",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "central-mare-fecunditatis-pit",
+    "bin": "low2",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 0.6666666666666666
+   },
+   {
+    "pit_id": "central-mare-fecunditatis-pit",
+    "bin": "low3",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "compton-pit",
+    "bin": "low1",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "compton-pit",
+    "bin": "low2",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "compton-pit",
+    "bin": "low3",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "lacus-mortis-pit",
+    "bin": "control",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "lacus-mortis-pit",
+    "bin": "low1",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "lacus-mortis-pit",
+    "bin": "low2",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "mare-ingenii-pit",
+    "bin": "control",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "mare-ingenii-pit",
+    "bin": "low1",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 0.6666666666666666
+   },
+   {
+    "pit_id": "mare-ingenii-pit",
+    "bin": "low2",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "mare-ingenii-pit",
+    "bin": "low3",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "mare-insularum-pit",
+    "bin": "low3",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "mare-moscoviense-pit",
+    "bin": "control",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "mare-moscoviense-pit",
+    "bin": "low1",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "mare-serenitatis-pit",
+    "bin": "control",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 0.3333333333333333
+   },
+   {
+    "pit_id": "mare-serenitatis-pit",
+    "bin": "low1",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 0.3333333333333333
+   },
+   {
+    "pit_id": "mare-serenitatis-pit",
+    "bin": "low3",
+    "group": "mare_trained",
+    "real": 0,
+    "twins": 0.0
+   },
+   {
+    "pit_id": "mare-tranquillitatis-pit",
+    "bin": "control",
+    "group": "mare_not_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "mare-tranquillitatis-pit",
+    "bin": "low2",
+    "group": "mare_not_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "mare-tranquillitatis-pit",
+    "bin": "low3",
+    "group": "mare_not_trained",
+    "real": 1,
+    "twins": 0.6666666666666666
+   },
+   {
+    "pit_id": "marius-hills-pit",
+    "bin": "control",
+    "group": "mare_not_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "marius-hills-pit",
+    "bin": "low2",
+    "group": "mare_not_trained",
+    "real": 1,
+    "twins": 0.6666666666666666
+   },
+   {
+    "pit_id": "marius-hills-pit",
+    "bin": "low3",
+    "group": "mare_not_trained",
+    "real": 1,
+    "twins": 0.6666666666666666
+   },
+   {
+    "pit_id": "north-procellarum-1-pit",
+    "bin": "control",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "north-procellarum-1-pit",
+    "bin": "low1",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "north-procellarum-1-pit",
+    "bin": "low2",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 0.6666666666666666
+   },
+   {
+    "pit_id": "north-procellarum-1-pit",
+    "bin": "low3",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 0.6666666666666666
+   },
+   {
+    "pit_id": "north-procellarum-2-pit",
+    "bin": "control",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "north-procellarum-2-pit",
+    "bin": "low1",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "north-procellarum-2-pit",
+    "bin": "low3",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "runge-pit",
+    "bin": "control",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 0.0
+   },
+   {
+    "pit_id": "runge-pit",
+    "bin": "low2",
+    "group": "mare_trained",
+    "real": 0,
+    "twins": 0.0
+   },
+   {
+    "pit_id": "sinus-iridum-pit",
+    "bin": "control",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "sinus-iridum-pit",
+    "bin": "low1",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "sinus-iridum-pit",
+    "bin": "low2",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "sinus-iridum-pit",
+    "bin": "low3",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "southwest-mare-tranquillitatis-pit",
+    "bin": "control",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "southwest-mare-tranquillitatis-pit",
+    "bin": "low2",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 0.3333333333333333
+   },
+   {
+    "pit_id": "southwest-mare-tranquillitatis-pit",
+    "bin": "low3",
+    "group": "mare_trained",
+    "real": 1,
+    "twins": 0.6666666666666666
+   },
+   {
+    "pit_id": "west-marius-hills-pit",
+    "bin": "control",
+    "group": "mare_not_trained",
+    "real": 0,
+    "twins": 1.0
+   },
+   {
+    "pit_id": "west-marius-hills-pit",
+    "bin": "low3",
+    "group": "mare_not_trained",
+    "real": 0,
+    "twins": 1.0
+   }
+  ]
+ }
+}

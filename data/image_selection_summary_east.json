@@ -1,0 +1,194 @@
+{
+ "made_utc": "2026-12-21 08:50",
+ "chosen_candidate": "E_east_frigoris",
+ "why": "East Frigoris south-east of Galle: same latitude advantage; the eastern mare is reported to have older basalts and polygonal wrinkle ridges (not checked for this exact box).",
+ "box_before_resize": [
+  52.0,
+  55.0,
+  25.0,
+  31.0
+ ],
+ "final_box_south_north_west_east": [
+  52.0,
+  55.0,
+  25.0,
+  31.0
+ ],
+ "final_box_text": "52.00N to 55.00N, 25.00E to 31.00E",
+ "final_box_area_km2": 9845,
+ "north_of_50N": true,
+ "sized_with": "essa",
+ "target_images": 300,
+ "criteria": {
+  "essa": {
+   "name": "essa",
+   "res_max": 1.5,
+   "res_inclusive": false,
+   "inc_max": 70.0,
+   "emi_max": 5.0
+  },
+  "relaxed": {
+   "name": "relaxed",
+   "res_max": 2.0,
+   "res_inclusive": true,
+   "inc_max": 70.0,
+   "emi_max": 5.0
+  }
+ },
+ "overlap_rule": {
+  "min_frac": 0.2,
+  "min_km2": 40.0
+ },
+ "final_box_mare_frac": 1.0,
+ "final_box_known_pits": [],
+ "known_pits_in_frigoris_window": 1,
+ "essa": {
+  "n_images": 489,
+  "n_pairs": 261,
+  "coverage_frac": 1.0,
+  "n_images_adding_coverage": 54,
+  "n_images_for_95pct_of_coverage": 38,
+  "download_gb": 109.61,
+  "download_gb_adding_coverage": 13.19,
+  "median_resolution_m": 1.075333
+ },
+ "relaxed": {
+  "n_images": 585,
+  "n_pairs": 313,
+  "coverage_frac": 1.0,
+  "n_images_adding_coverage": 40,
+  "n_images_for_95pct_of_coverage": 27,
+  "download_gb": 130.32,
+  "download_gb_adding_coverage": 10.21,
+  "median_resolution_m": 1.139499
+ },
+ "counts_by_threshold": [
+  {
+   "res_max": 1.0,
+   "inc_max": 60.0,
+   "images": 136
+  },
+  {
+   "res_max": 1.0,
+   "inc_max": 70.0,
+   "images": 214
+  },
+  {
+   "res_max": 1.0,
+   "inc_max": 80.0,
+   "images": 318
+  },
+  {
+   "res_max": 1.5,
+   "inc_max": 60.0,
+   "images": 306
+  },
+  {
+   "res_max": 1.5,
+   "inc_max": 70.0,
+   "images": 489
+  },
+  {
+   "res_max": 1.5,
+   "inc_max": 80.0,
+   "images": 709
+  },
+  {
+   "res_max": 2.0,
+   "inc_max": 60.0,
+   "images": 333
+  },
+  {
+   "res_max": 2.0,
+   "inc_max": 70.0,
+   "images": 585
+  },
+  {
+   "res_max": 2.0,
+   "inc_max": 80.0,
+   "images": 865
+  },
+  {
+   "res_max": 99.0,
+   "inc_max": 60.0,
+   "images": 333
+  },
+  {
+   "res_max": 99.0,
+   "inc_max": 70.0,
+   "images": 585
+  },
+  {
+   "res_max": 99.0,
+   "inc_max": 80.0,
+   "images": 865
+  }
+ ],
+ "candidates": [
+  {
+   "name": "E_east_frigoris",
+   "box": [
+    52.0,
+    55.0,
+    25.0,
+    31.0
+   ],
+   "why": "East Frigoris south-east of Galle: same latitude advantage; the eastern mare is reported to have older basalts and polygonal wrinkle ridges (not checked for this exact box).",
+   "area_km2": 9845,
+   "mare_frac": 1.0,
+   "known_pits": [],
+   "essa": {
+    "n_images": 489,
+    "n_pairs": 261,
+    "coverage_frac": 1.0,
+    "n_images_adding_coverage": 54,
+    "n_images_for_95pct_of_coverage": 38,
+    "download_gb": 109.61,
+    "download_gb_adding_coverage": 13.19,
+    "median_resolution_m": 1.075333
+   },
+   "relaxed": {
+    "n_images": 585,
+    "n_pairs": 313,
+    "coverage_frac": 1.0,
+    "n_images_adding_coverage": 40,
+    "n_images_for_95pct_of_coverage": 27,
+    "download_gb": 130.32,
+    "download_gb_adding_coverage": 10.21,
+    "median_resolution_m": 1.139499
+   }
+  }
+ ],
+ "images_in_window": 84640,
+ "cache_stats": {
+  "records_read": 2382674,
+  "in_window": 84640,
+  "no_corners": 0,
+  "members_skipped": 0,
+  "duplicates": 0,
+  "unique_in_window": 84640,
+  "seconds": 12.3,
+  "zips_read": [
+   "NAC_EQ_COMMISSIONING_180.ZIP",
+   "NAC_EQ_EXTENDED_SCIENCE_MISSION_180.ZIP",
+   "NAC_EQ_FIFTH_EXTENDED_SCIENCE_MISSION_180.ZIP",
+   "NAC_EQ_FOURTH_EXTENDED_SCIENCE_MISSION_180.ZIP",
+   "NAC_EQ_NOMINAL_MISSION_180.ZIP",
+   "NAC_EQ_SCIENCE_MISSION_180.ZIP",
+   "NAC_EQ_SECOND_EXTENDED_SCIENCE_MISSION_180.ZIP",
+   "NAC_EQ_SIXTH_EXTENDED_SCIENCE_MISSION_180.ZIP",
+   "NAC_EQ_THIRD_EXTENDED_SCIENCE_MISSION_180.ZIP",
+   "NAC_NP_COMMISSIONING.ZIP",
+   "NAC_NP_EXTENDED_SCIENCE_MISSION.ZIP",
+   "NAC_NP_FIFTH_EXTENDED_SCIENCE_MISSION.ZIP",
+   "NAC_NP_FOURTH_EXTENDED_SCIENCE_MISSION.ZIP",
+   "NAC_NP_NOMINAL_MISSION.ZIP",
+   "NAC_NP_SCIENCE_MISSION.ZIP",
+   "NAC_NP_SECOND_EXTENDED_SCIENCE_MISSION.ZIP",
+   "NAC_NP_SIXTH_EXTENDED_SCIENCE_MISSION.ZIP",
+   "NAC_NP_THIRD_EXTENDED_SCIENCE_MISSION.ZIP"
+  ]
+ },
+ "missing_footprint_files": [],
+ "notes": []
+}

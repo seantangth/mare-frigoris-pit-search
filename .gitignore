@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pt
+footprints/
+lists/
+out/
+essa_out/

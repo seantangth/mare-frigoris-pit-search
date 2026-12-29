@@ -1,0 +1,35 @@
+pit_id,name,group,bin,edr_product_id,resolution_m,incidence_deg,conf_p,found_p,conf_u15,found_u15,conf_unat,found_unat
+bel-kovich-a-pit,Bel'kovich A Pit,mare_not_trained,low1,M1148969770LE,1.452103,56.68,0.9871,1,0.9976,1,0.0,0
+bel-kovich-a-pit,Bel'kovich A Pit,mare_not_trained,low2,M1240777643LE,1.369222,58.32,0.9814,1,0.9941,1,0.6881,1
+bel-kovich-a-pit,Bel'kovich A Pit,mare_not_trained,low3,M128727218LE,0.54913,68.18,0.0,0,0.0,0,0.0,0
+central-mare-fecunditatis-pit,Central Mare Fecunditatis Pit,mare_trained,low2,M1107960917RE,1.099787,62.93,0.9998,1,0.9999,1,0.9967,1
+central-mare-fecunditatis-pit,Central Mare Fecunditatis Pit,mare_trained,low3,M1264506099RE,0.785387,65.21,0.9771,1,0.9809,1,0.9948,1
+compton-pit,Compton Pit,mare_trained,low1,M1299445622LE,1.384441,55.27,0.9968,1,0.9999,1,0.9592,1
+compton-pit,Compton Pit,mare_trained,low2,M1316986919RE,1.113567,62.59,0.9999,1,0.9997,1,0.9991,1
+compton-pit,Compton Pit,mare_trained,low3,M1347526793RE,1.194439,66.84,0.9991,1,0.9992,1,0.9989,1
+lacus-mortis-pit,Lacus Mortis Pit,mare_trained,low1,M1376256177RE,0.887283,53.97,1.0,1,1.0,1,0.9902,1
+lacus-mortis-pit,Lacus Mortis Pit,mare_trained,low2,M1114008179RE,1.474725,58.73,1.0,1,0.9998,1,0.9979,1
+mare-ingenii-pit,Mare Ingenii Pit,mare_trained,low1,M128202846LE,0.550603,54.25,0.9999,1,0.9996,1,0.9986,1
+mare-ingenii-pit,Mare Ingenii Pit,mare_trained,low2,M1398859405LE,0.9919,62.67,0.9994,1,0.865,1,0.9966,1
+mare-ingenii-pit,Mare Ingenii Pit,mare_trained,low3,M145896212LE,0.666549,68.28,0.9986,1,0.9998,1,0.9337,1
+mare-insularum-pit,Mare Insularum Pit,mare_trained,low3,M1112004562LE,1.154357,68.3,0.9998,1,0.9997,1,0.9997,1
+mare-moscoviense-pit,Mare Moscoviense Pit,mare_trained,low1,M1340225647RE,1.062895,54.77,0.9999,1,0.9998,1,1.0,1
+mare-serenitatis-pit,Mare Serenitatis Pit,mare_trained,low1,M1348138792LE,1.025113,56.17,0.913,1,0.9997,1,0.9997,1
+mare-serenitatis-pit,Mare Serenitatis Pit,mare_trained,low3,M1319946540RE,0.938268,68.44,0.0,0,0.0,0,0.9817,1
+mare-tranquillitatis-pit,Mare Tranquillitatis Pit,mare_not_trained,low2,M1279892111LE,0.954169,57.91,0.9996,1,0.9984,1,0.9999,1
+mare-tranquillitatis-pit,Mare Tranquillitatis Pit,mare_not_trained,low3,M1230505012RE,0.831321,67.46,0.9998,1,0.9996,1,0.0,0
+marius-hills-pit,Marius Hills Pit,mare_not_trained,low2,M1274609891LE,0.935354,59.13,0.9998,1,0.9999,1,0.9946,1
+marius-hills-pit,Marius Hills Pit,mare_not_trained,low3,M1158119389RE,1.109709,67.95,0.9997,1,0.0,0,0.9995,1
+north-procellarum-1-pit,North Procellarum 1 Pit,mare_trained,low1,M1333315276LE,1.016522,53.17,0.9847,1,0.9934,1,0.9769,1
+north-procellarum-1-pit,North Procellarum 1 Pit,mare_trained,low2,M1348546440LE,1.047197,60.2,1.0,1,1.0,1,0.9939,1
+north-procellarum-1-pit,North Procellarum 1 Pit,mare_trained,low3,M1354457618LE,1.075496,67.03,0.5335,1,0.9999,1,0.9973,1
+north-procellarum-2-pit,North Procellarum 2 Pit,mare_trained,low1,M1333315276LE,1.016522,53.17,0.9999,1,0.9995,1,0.9999,1
+north-procellarum-2-pit,North Procellarum 2 Pit,mare_trained,low3,M1219244268RE,1.1559,68.22,0.9998,1,0.9984,1,0.9986,1
+runge-pit,Runge Pit,mare_trained,low2,M119285915RE,0.519258,61.27,0.0,0,0.0,0,0.9997,1
+sinus-iridum-pit,Sinus Iridum Pit,mare_trained,low1,M1221480688LE,1.273563,56.26,0.9999,1,0.9998,1,0.9999,1
+sinus-iridum-pit,Sinus Iridum Pit,mare_trained,low2,M1243871871LE,1.228753,62.17,0.9999,1,0.9998,1,0.9997,1
+sinus-iridum-pit,Sinus Iridum Pit,mare_trained,low3,M1280277952RE,1.237017,64.56,0.9989,1,0.9982,1,0.928,1
+south-marius-hills-pit,South Marius Hills Pit,mare_not_trained,low2,M181545193RE,1.274249,62.77,0.9896,1,0.7747,1,0.9984,1
+southwest-mare-tranquillitatis-pit,Southwest Mare Tranquillitatis Pit,mare_trained,low2,M1437293895RE,0.705152,62.33,0.9949,1,0.0,0,0.9958,1
+southwest-mare-tranquillitatis-pit,Southwest Mare Tranquillitatis Pit,mare_trained,low3,M1234088386LE,0.982363,68.97,0.9664,1,0.9532,1,0.9791,1
+west-marius-hills-pit,West Marius Hills Pit,mare_not_trained,low3,M1234637098LE,1.130722,63.91,0.0,0,0.0,0,0.0,0

@@ -1,0 +1,26 @@
+{
+ "pits": 7980,
+ "tiles": 1995,
+ "tiles_with_one_pit": 300,
+ "images": 247,
+ "western_mare_used": true,
+ "bands": [
+  [
+   50,
+   58
+  ],
+  [
+   58,
+   63
+  ],
+  [
+   63,
+   70.01
+  ]
+ ],
+ "scanned_mare_km2_by_band": {
+  "0": 34180.0,
+  "1": 14603.0,
+  "2": 24602.9
+ }
+}

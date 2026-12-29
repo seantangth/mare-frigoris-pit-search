@@ -1,0 +1,97 @@
+{
+ "readers": [
+  {
+   "reader": 1,
+   "answered": 66,
+   "hit_rate_per_pit": {
+    "pits": 16,
+    "share": 0.875,
+    "exact95": [
+     0.617,
+     0.984
+    ]
+   },
+   "hit_rate_views": {
+    "n": 24,
+    "yes": 22,
+    "share": 0.917,
+    "exact95": [
+     0.73,
+     0.99
+    ]
+   },
+   "false_alarm": {
+    "n": 32,
+    "yes": 1,
+    "share": 0.031,
+    "exact95": [
+     0.001,
+     0.162
+    ]
+   },
+   "false_alarm_never_seen_before": {
+    "n": 12,
+    "yes": 1,
+    "share": 0.083,
+    "exact95": [
+     0.002,
+     0.385
+    ]
+   },
+   "false_alarm_survey_again": {
+    "n": 20,
+    "yes": 0,
+    "share": 0.0,
+    "exact95": [
+     0.0,
+     0.168
+    ]
+   },
+   "cannot_tell": {
+    "n": 56,
+    "yes": 1,
+    "share": 0.018,
+    "exact95": [
+     0.0,
+     0.096
+    ]
+   },
+   "verdict_on_new_detections": {
+    "M1279912337RE_r018_c002_d001": "crater",
+    "M1325796581RE_r018_c001_d001": "crater",
+    "M1279912337RE_r005_c002_d001": "crater",
+    "M1345706975LE_r000_c001_d001": "crater",
+    "M1271714700RE_r011_c001_d001": "crater",
+    "M1279912337RE_r004_c001_d001": "crater"
+   },
+   "pits_missed": [
+    [
+     "T02",
+     "Mare Moscoviense Pit",
+     "crater"
+    ],
+    [
+     "T45",
+     "North Procellarum 2 Pit",
+     "crater"
+    ]
+   ],
+   "called_pit": [
+    [
+     "T03",
+     "M1120669784RE_r000_c000_d001"
+    ]
+   ],
+   "repeats_same_as_before": {
+    "n": 20,
+    "yes": 19,
+    "share": 0.95,
+    "exact95": [
+     0.751,
+     0.999
+    ]
+   }
+  }
+ ],
+ "pairs": []
+}

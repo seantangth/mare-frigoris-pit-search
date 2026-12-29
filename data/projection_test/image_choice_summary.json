@@ -1,0 +1,33 @@
+{
+ "seed": 20261228,
+ "frigoris": 50,
+ "incidence_cuts": [
+  57.22,
+  62.84
+ ],
+ "per_band": {
+  "2": 17,
+  "1": 16,
+  "0": 17
+ },
+ "frigoris_survey_detections": 49,
+ "frigoris_area_km2": 18617,
+ "known_pit_images": 33,
+ "known_pit_views": 34,
+ "known_pits": 17,
+ "views_found_in_survey": 30,
+ "trial": [
+  "M1190539418LE",
+  "M1149446661RE",
+  "M128202846LE",
+  "M1114008179RE"
+ ],
+ "batches": {
+  "trial": 4,
+  "batch3": 20,
+  "batch4": 20,
+  "batch1": 19,
+  "batch2": 20
+ },
+ "gb_to_download": 20.9
+}
